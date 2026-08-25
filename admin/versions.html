@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Release history — subscriptions.sgit.ai</title>
+<meta name="description" content="Every release of subscriptions.sgit.ai, what shipped in it, and the version the pipeline tagged.">
+<link rel="canonical" href="https://subscriptions.sgit.ai/admin/versions.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="subscriptions.sgit.ai">
+<meta property="og:url" content="https://subscriptions.sgit.ai/admin/versions.html">
+<meta property="og:title" content="Release history">
+<meta property="og:description" content="Every release of this site, tagged automatically by the pipeline from a single version file that has to agree with the release commit's subject.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<nav class="site"><div class="row">
+  <a class="brand" href="../index.html">subscriptions<span>.sgit.ai</span></a>
+  <a class="parent" href="https://sgit.ai" title="sgit.ai — the parent project: the vault layer and CLI this site's workflows run on, and the network this site is a member of">↗ part of <b>sgit.ai</b></a>
+  <span class="stage-pill">record, never verdict</span>
+  <a class="ver" href="../admin/versions.html" title="Site release history">v0.1.0</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
+  <div class="nav-items">
+    <div class="ni ni-has">
+      <a class="nl" href="../standard/index.html">The standard<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../standard/index.html">&#9679; The five clauses</a>
+      <a class="sl" href="../standard/proposal/index.html">The proposal (draft law)</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../register/index.html">The register<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../register/index.html">&#9679; Do you hold it?</a>
+      <a class="sl" href="../register/index.html#governance">Governance &amp; schema</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../exit/index.html">Evidence<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../exit/index.html">&#9679; Exit-path method</a>
+      <a class="sl" href="../law/index.html">The law</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl" href="../workflows/index.html">How it works<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../workflows/index.html">Workflows &amp; vaults</a>
+      <a class="sl" href="../service/index.html">The service (later)</a>
+      </div>
+    </div>
+    <div class="ni ni-has">
+      <a class="nl here" href="../documents/index.html">Site<span class="caret">&#9662;</span></a>
+      <div class="sub">
+      <a class="sl" href="../documents/index.html">The documents</a>
+      <a class="sl" href="../network/index.html">The network</a>
+      <a class="sl" href="../shipped/index.html">What this site ships</a>
+      <a class="sl" href="../admin/comms.html">Comms: tasks &amp; requests</a>
+      <a class="sl here" href="../admin/versions.html">Release history</a>
+      <a class="sl" href="../admin/index.html">Admin &amp; engineering</a>
+      </div>
+    </div>
+  </div>
+  <a class="gh" href="https://github.com/SGit-AI/SGit-AI__Website__Subscriptions">★ GitHub</a>
+  <script src="../assets/nav.js" defer></script>
+</div></nav>
+
+<main class="doc">
+<div class="crumb"><a href="../index.html">subscriptions.sgit.ai</a> / <a href="index.html">admin</a> / versions</div>
+<h1>Release history</h1>
+<p class="lead">Every push to the release branch is a minor release, tagged automatically from <a href="build/version.txt">one version file</a> that has to agree with the release commit's subject before the tag exists. <a href="index.html#pipeline">How the pipeline does it.</a></p>
+
+<div class="tablewrap"><table class="vers">
+  <thead><tr><th>Version</th><th>Date</th><th>What shipped</th></tr></thead>
+  <tbody>
+    <tr>
+      <td class="vnum">v0.1.0</td>
+      <td>25 Aug 2026</td>
+      <td><b>The site, first release — the standard, the register, and the pipeline that enforces its constitution.</b> Built from the v0.33.62 brief pack, in the build order the brief specifies. <a href="../standard/index.html">The standard</a> first: five externally-checkable clauses, the conformance route, the empty adopters list, and <a href="../standard/proposal/index.html">the proposal for legislation</a> mapped against the not-yet-in-force spring-2027 regime. <a href="../register/index.html">The register</a> second, with its question, its no-verdict entry format, the three answers, the inconsistency test, and its governance — published with <b>zero entries</b>, because the five items that block a first row (solicitor review, the selection rule, the refusal interval, the versioned template, the authority-capture workflow) are none of them complete, and this release says so plainly rather than seeding the table with the founder's own cases. <a href="../exit/index.html">The exit-path method</a> is published and has not yet been run against a single company — the method exists, the measurements do not, and this release does not fake them. <a href="../law/index.html">The law</a>: the UK levers ranked, dated 25 August 2026, with a named owner and a commencement-status table stating plainly that the 2027 regime is not yet in force. <a href="../workflows/index.html">Workflows &amp; vaults</a>: the March 2026 pipeline reused, the three-vault architecture, and the honest limit published — an agent reading bank statements reads plaintext, which is why bring-your-own-model is the default. <a href="../service/index.html">/service/</a> ships thin, as specified, with nothing about pricing on it. <b>This site's own constitution is enforced by CI</b>: any register entry carrying a verdict word from a published blocklist fails the build. Plus the agent surface — <a href="../llms.txt">llms.txt</a>, <a href="../llms-full.txt">llms-full.txt</a>, a markdown twin, a sitemap — and <a href="../documents/index.html">ten source documents published whole</a>, including both raw strategy briefs and the override between them.</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<div class="pagenav">
+  <a href="comms.html">← Comms</a>
+  <a href="index.html">Admin &amp; engineering →</a>
+</div>
+</main>
+
+<footer class="site"><div class="cols">
+  <div>
+    <div class="brandline">subscriptions<span>.sgit.ai</span></div>
+    <p>A subscription is a discount for committing to regular use, not rent on something you have the right to ignore. Five checkable clauses, a public register that publishes the record and never the verdict, and the exit-path measurements behind it — CC BY 4.0, part of the <a href="https://sgit.ai" style="display:inline;padding:0"><b>sgit.ai</b></a> network.</p>
+    <p class="netline"><a href="https://sgit.ai"><b>↗ sgit.ai</b></a> — the parent project · <a href="https://risks.sgit.ai">↗ risks.sgit.ai</a> — registers, scoring, evidence · <a href="https://standards.sgit.ai">↗ standards.sgit.ai</a> — instruments as graphs · <a href="https://nfrs.sgit.ai">↗ nfrs.sgit.ai</a> — the dated-page discipline · <a href="https://sgit.ai/network/index.html">↗ the network</a></p>
+    <p class="partnote">⚠ Record, never verdict — no adjectives, no scores, anywhere on this site. The register launches empty: governance and the publishing rule ship before entry one. <a href="../shipped/index.html" style="display:inline;padding:0">What this site ships, and what is still pending</a>.</p>
+    <p class="verline">site <a href="../admin/versions.html">v0.1.0</a> · <a href="../admin/index.html">engineering</a></p>
+  </div>
+  <div>
+    <h4>The standard</h4>
+    <a href="../standard/index.html">&#9679; The five clauses</a>
+    <a href="../standard/proposal/index.html">The proposal (draft law)</a>
+    <a href="../register/index.html">The register</a>
+  </div>
+  <div>
+    <h4>Evidence</h4>
+    <a href="../exit/index.html">Exit-path method</a>
+    <a href="../law/index.html">The law</a>
+    <a href="../shipped/index.html">What this site ships</a>
+  </div>
+  <div>
+    <h4>How it works</h4>
+    <a href="../workflows/index.html">Workflows &amp; vaults</a>
+    <a href="../service/index.html">The service (later)</a>
+    <a href="../network/index.html">The network</a>
+  </div>
+  <div>
+    <h4>Site</h4>
+    <a href="../documents/index.html">The documents</a>
+    <a href="../admin/comms.html">Comms: tasks &amp; requests</a>
+    <a href="../admin/versions.html">Release history</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../llms-full.txt">llms-full.txt</a>
+  </div>
+</div></footer>
+
+</body>
+</html>
